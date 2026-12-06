@@ -50,7 +50,7 @@ final Map<String, Color> lrigColors = {
 // 白ルリグ
   "タマ": Color(0xFFffffff),"タウィル": Color(0xFFf8fbf8),"サシェ": Color(0xFFf3f3f2),"リメンバ": Color(0xFFc1e4e9),"ドーナ": Color(0xFFffdead),
   "アキノ": Color(0xFFfef3c9),"LION": Color(0xFFfffae6),"ノヴァ": Color(0xFFfffaf0),"ゆかゆか": Color(0xFFffebcd),"ガブリエラ": Color(0xFFfaebd7),
-  "るう子": Color(0xFFe6e6e6),"ゆきめ": Color(0xFFdaf3ef),"ハイティ":Color(0xFFFFFFF0),"エマ": Color(0xFFe5d2c5),"にじさんじ": Color(0xFFdcdddd),
+  "るう子": Color(0xFFe6e6e6),"ゆきめ": Color(0xFFdaf3ef),"ハイティ": Color(0xFFfffff0),"エマ": Color(0xFFe5d2c5),"にじさんじ": Color(0xFFdcdddd),
   "リゼ": Color(0xFFcbb994),"アンジュ": Color(0xFFe8ecef),"アズサ": Color(0xFFe5e4e6),"サオリ": Color(0xFFe9e4d4),"ネージュ": Color(0xFFeaf4fc),
 // 赤ルリグ
   "花代": Color(0xFFe60033),"ユヅキ": Color(0xFFb15237),"赤タマ": Color(0xFFea5506),"ララ・ルー": Color(0xFFc2302a),"リル": Color(0xFFea5506),
@@ -59,7 +59,7 @@ final Map<String, Color> lrigColors = {
 // 青ルリグ
   "ピルルク": Color(0xFF0095d9),"エルドラ": Color(0xFF674598),"ミルルン": Color(0xFF4c6cb3),"ソウイ": Color(0xFF274a78),"あや": Color(0xFF192f60),
   "青リメンバ": Color(0xFF00a497),"青タマ": Color(0xFF7ebeab),"青ウムル": Color(0xFF00a381),"レイ": Color(0xFF7ebea5),"タマゴ": Color(0xFF9ba88d),
-  "マドカ": Color(0xFFc0c6c9),"みこみこ": Color(0xFF5383c3),"ミカエラ": Color(0xFFada250),"あきら": Color(0xFFbed2c3),"ふたせ":Color(0xFF38A1DB),
+  "マドカ": Color(0xFFc0c6c9),"みこみこ": Color(0xFF5383c3),"ミカエラ": Color(0xFFada250),"あきら": Color(0xFFbed2c3),"ふたせ": Color(0xFF38a1db),
   "ネル": Color(0xFF84a2d4),"ミヤコ": Color(0xFF5d7ea3),"リップル": Color(0xFF243d5c),
 // 緑ルリグ
   "緑子": Color(0xFF3eb370),"アン": Color(0xFF028760),"アイヤイ": Color(0xFF88cb7f),"メル": Color(0xFF69b076),"ママ": Color(0xFF316745),
